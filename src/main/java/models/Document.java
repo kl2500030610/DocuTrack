@@ -1,8 +1,12 @@
 package models;
 
 import java.io.File;
+import jakarta.persistence.*;
 
+@Entity
+@Table(name = "documents")
 public class Document implements Comparable<Document> {
+    @Id
     public int documentId;
     public String title;
     public String author;
@@ -11,6 +15,8 @@ public class Document implements Comparable<Document> {
     public int accessFrequency;
     public int fileSizeKB;
     public String filePath;
+
+    protected Document() {}
 
     public Document(int documentId, String title, String author, String category,
                     long creationTimestamp, int accessFrequency, int fileSizeKB) {

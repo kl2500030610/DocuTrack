@@ -4,3 +4,6 @@ build/
 .idea/
 *.iml
 *.log
+target/
+*.jar
+*.war
